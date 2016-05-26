@@ -14,7 +14,7 @@ sample3,ZZZ.bam
 ```
 
 ### 注意点
-BRIC-seqデータを解析するRライブラリ「BridgeR」は、ggplot2 (<=1.0.1)のバージョンでのみ動作する。
+BRIC-seqデータの解析に使うRパッケージ「BridgeR」は、ggplot2 (<=1.0.1)のバージョンでのみ動作する。
 古いバージョンのggplot2をインストールする方法は以下のとおり。
 ```
 install.packages("devtools")
