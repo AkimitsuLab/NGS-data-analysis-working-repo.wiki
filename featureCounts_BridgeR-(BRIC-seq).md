@@ -22,6 +22,7 @@ devtools::install_version("ggplot2", version = "1.0.1")
 ```
 
 ### RとRパッケージのバージョン（動作確認済）
+```
 > sessionInfo()
 R version 3.2.1 (2015-06-18)
 Platform: x86_64-unknown-linux-gnu (64-bit)
@@ -49,3 +50,4 @@ loaded via a namespace (and not attached):
 [13] stringi_1.0-1    reshape2_1.4.1   data.table_1.9.6 proto_0.3-10
 [17] tools_3.2.1      stringr_1.0.0    munsell_0.4.3    shiny_0.13.1
 [21] httpuv_1.3.3     colorspace_1.2-6 BSDA_1.01        htmltools_0.3.5
+```
