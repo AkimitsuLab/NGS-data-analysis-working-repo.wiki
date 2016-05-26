@@ -1,4 +1,4 @@
-## featureCounts->BridgeR workflow
+## featureCounts-BridgeR workflow
 ```
 INPUTS:  featureCounts-BridgeR_test.sh   -->   OUTPUTS:  BridgeR_5C_HalfLife_calculation_R2_selection.txt
          sample_table.txt                
