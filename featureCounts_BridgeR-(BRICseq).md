@@ -37,17 +37,17 @@ locale:
 [11] LC_MEASUREMENT=ja_JP.UTF-8 LC_IDENTIFICATION=C
 
 attached base packages:
-[1] grid      stats     graphics  grDevices utils     datasets  methods
-[8] base
+[1] methods   stats     graphics  grDevices utils     datasets  base
 
 other attached packages:
-[1] BridgeR_0.2
+[1] ggplot2_1.0.1 BridgeR_0.2
 
 loaded via a namespace (and not attached):
  [1] Rcpp_0.12.5      digest_0.6.9     mime_0.4         MASS_7.3-45
- [5] R6_2.1.2         chron_2.3-47     plyr_1.8.3       xtable_1.8-2
- [9] gtable_0.2.0     magrittr_1.5     scales_0.4.0     ggplot2_1.0.1
+ [5] R6_2.1.2         chron_2.3-47     grid_3.2.1       plyr_1.8.3
+ [9] xtable_1.8-2     gtable_0.2.0     magrittr_1.5     scales_0.4.0
 [13] stringi_1.0-1    reshape2_1.4.1   data.table_1.9.6 proto_0.3-10
-[17] tools_3.2.1      stringr_1.0.0    munsell_0.4.3    shiny_0.13.1
-[21] httpuv_1.3.3     colorspace_1.2-6 BSDA_1.01        htmltools_0.3.5
+[17] outliers_0.14    tools_3.2.1      stringr_1.0.0    munsell_0.4.3
+[21] shiny_0.13.1     httpuv_1.3.3     colorspace_1.2-6 BSDA_1.01
+[25] htmltools_0.3.5
 ```
