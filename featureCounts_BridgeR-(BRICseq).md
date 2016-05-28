@@ -5,7 +5,7 @@ INPUTS:  featureCounts-BridgeR_test.sh   -->   OUTPUTS:  BridgeR_5C_HalfLife_cal
 ```
 ### 実行例
 ```
-featureCounts-BridgeR_test.sh sample_table.txt
+./featureCounts-BridgeR_test.sh sample_table.txt
 ```
 ### sample_table.txtの用意
 sample_table.txtは下記のような構成になっている。
