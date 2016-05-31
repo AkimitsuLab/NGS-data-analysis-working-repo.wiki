@@ -9,7 +9,7 @@ karyotype = data/karyotype/karyotype.human.txt
 [karyotypeの詳細](http://circos.ca/documentation/tutorials/ideograms/karyotypes/)
 
 ### SPACING
-<spacing>ブロック中に、染色体同士でどれだけ間隔を開けるか設定することができる。
+`<spacing>`ブロック中に、染色体同士でどれだけ間隔を開けるか設定することができる。
 ```
 <spacing>
 default = 0.005r
@@ -18,7 +18,7 @@ default = 0.005r
 
 ### IDEOGRAMS
 各染色体の情報をどのように描写するか、そのパラメータを設定するのが、IDEOGRAMになります。  
-<ideogram>ブロック中に記載することもできますし、別ファイルとして用意してインポートすることもできます。
+`<ideogram>`ブロック中に記載することもできますし、別ファイルとして用意してインポートすることもできます。
 ```
 <ideogram>
 </ideogram>
