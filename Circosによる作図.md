@@ -28,3 +28,12 @@ default = 0.005r
 ```
 <<include /path/to/ideogram.conf>>
 ```
+例えば、`radius`で染色体の円の大きさ（ポジション）を指定する。
+```
+radius = 0.90r
+```
+`thickness`で厚みを指定する。
+`p`はピクセル(pixel)を意味している。
+```
+thickness = 0.20p
+```
