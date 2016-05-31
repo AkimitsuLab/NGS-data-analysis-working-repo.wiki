@@ -9,7 +9,8 @@ karyotype = data/karyotype/karyotype.human.txt
 [karyotypeの詳細](http://circos.ca/documentation/tutorials/ideograms/karyotypes/)
 
 ### SPACING
-`<spacing>`ブロック中に、染色体同士でどれだけ間隔を開けるか設定することができる。
+`<spacing>`ブロック中に、染色体同士でどれだけ間隔を開けるか設定することができる。  
+ここで、`r`とは「円周」を意味しており、下記の設定では円周の「0.5%分」間隔を開けるという意味。
 ```
 <spacing>
 default = 0.005r
