@@ -46,5 +46,6 @@ stroke_thickness = 2p
 `thickness`で厚みを指定している。`p`はピクセル(pixel)を意味している。  
 `fill`をYesにすると、karyotypeで指定されている各染色体の色を使用する。  
 `stroke_color`は縁の色を指定する。
-`stroke_thickness`は縁の太さを指定する。
+`stroke_thickness`は縁の太さを指定する。  
+![](https://github.com/AkimitsuLab/NGS-data-analysis-working-repo/blob/master/img/Circos%20Tutorials_%20Quick%20Start%20-%20Hello%20World%20__%20CIRCOS%20Circular%20GenomeingData%20Visualization%20-%20Google%20Chrome%202016-06-01%2020.39.50.png)
 [色の選択についての詳細](http://www.circos.ca/documentation/tutorials/configuration/configuration_files/)  
