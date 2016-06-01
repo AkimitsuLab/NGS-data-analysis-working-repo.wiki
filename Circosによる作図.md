@@ -1,3 +1,5 @@
+詳しくは本家のチュートリアルを参照のこと。  
+[Circos Tutorials](http://circos.ca/documentation/tutorials)
 ## 基本
 ### KARYOTYPE
 染色体の名前、サイズ、色を定義するためのファイルであり、必ず指定しなければなりません。
