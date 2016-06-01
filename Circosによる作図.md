@@ -37,10 +37,14 @@ default = 0.005r
 radius = 0.90r
 thickness = 0.20p
 fill = yes 
+stroke_color = dgrey  
+stroke_thickness = 2p  
 
 </ideogram>
 ```
 `radius`で染色体の円の大きさ（ポジション）を指定している。  
 `thickness`で厚みを指定している。`p`はピクセル(pixel)を意味している。  
 `fill`をYesにすると、karyotypeで指定されている各染色体の色を使用する。  
+`stroke_color`は縁の色を指定する。
+`stroke_thickness`は縁の太さを指定する。
 [色の選択についての詳細](http://www.circos.ca/documentation/tutorials/configuration/configuration_files/)  
