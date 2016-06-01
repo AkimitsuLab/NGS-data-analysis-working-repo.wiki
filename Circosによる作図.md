@@ -41,3 +41,4 @@ fill = yes
 `radius`で染色体の円の大きさ（ポジション）を指定している。  
 `thickness`で厚みを指定している。`p`はピクセル(pixel)を意味している。  
 `fill`をYesにすると、karyotypeで指定されている各染色体の色を使用する。  
+[色の選択についての詳細](http://www.circos.ca/documentation/tutorials/configuration/configuration_files/)  
