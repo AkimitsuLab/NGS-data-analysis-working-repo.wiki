@@ -145,3 +145,24 @@ multiplier = 1e-6
 format = %d
 ```
 `format`を指定して、整数で表示したり、小数点を含めて表示させることができます。
+
+```
+<tick>
+spacing        = 5u
+size           = 10p
+</tick>
+
+<tick>
+spacing        = 25u
+size           = 15p
+show_label     = yes
+label_size     = 20p
+label_offset   = 10p
+format         = %d
+</tick>
+```
+１つ目  
+`u`は`chromosome_unit`を意味しており、5刻みで補助目盛りを表示させる。`multiplier`の効果で同じ5でも意味が変わってくるので注意。現在のサイズを把握しておくこと。  
+２つ目  
+先の補助目盛りとOverlayさせる形で表示。こっちではラベルも表示させる。より大きな間隔で補助目盛りなどを指定するのが普通。  
+`label_offset`で表示させる場所を指定。大きいとより外側に表示させる。（`label_radius`は指定できない？）
