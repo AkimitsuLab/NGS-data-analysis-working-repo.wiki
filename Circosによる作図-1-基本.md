@@ -8,14 +8,7 @@ karyotype = data/karyotype/karyotype.human.txt
 サポートされていない種のkaryotypeを書きたい場合は、下記を参照のこと。  
 [karyotypeの詳細](http://circos.ca/documentation/tutorials/ideograms/karyotypes/)
 
-### SPACING
-`<spacing>`ブロック中に、染色体同士でどれだけ間隔を開けるか設定することができる。  
-ここで、`r`とは「円周」を意味しており、下記の設定では円周の「0.5%分」間隔を開けるという意味。
-```
-<spacing>
-default = 0.005r
-</spacing>
-```
+
 
 ### IDEOGRAMS
 各染色体の情報をどのように描写するか、そのパラメータを設定するのが、IDEOGRAMになります。  
@@ -47,6 +40,15 @@ stroke_thickness = 2p
 `stroke_thickness`は縁の太さを指定する。  
 ![](https://github.com/AkimitsuLab/NGS-data-analysis-working-repo/blob/master/img/Circos%20Tutorials_%20Quick%20Start%20-%20Hello%20World%20__%20CIRCOS%20Circular%20GenomeingData%20Visualization%20-%20Google%20Chrome%202016-06-01%2020.39.50.png)
 [色の選択についての詳細](http://www.circos.ca/documentation/tutorials/configuration/configuration_files/)  
+
+### スペース
+`<spacing>`ブロック中に、染色体同士でどれだけ間隔を開けるか設定することができる。  
+ここで、`r`とは「円周」を意味しており、下記の設定では円周の「0.5%分」間隔を開けるという意味。
+```
+<spacing>
+default = 0.005r
+</spacing>
+```
 
 ### ラベル
 各染色体のエリアにラベル付けすることもできます。
@@ -120,3 +122,25 @@ color            = black
 thickness        = 2p
 ```
 いつもの設定方法を踏襲してる。
+
+```
+
+# the tick label is derived by multiplying the tick position
+# by 'multiplier' and casting it in 'format':
+#
+# sprintf(format,position*multiplier)
+
+multiplier = 1e-6
+```
+
+```
+# %d   - integer
+# %f   - float
+# %.1f - float with one decimal
+# %.2f - float with two decimals
+#
+# for other formats, see http://perldoc.perl.org/functions/sprintf.html
+
+format = %d
+```
+`format`を指定して、整数で表示したり、小数点を含めて表示させることができます。
