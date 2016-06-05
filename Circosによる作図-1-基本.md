@@ -40,10 +40,28 @@ stroke_thickness = 2p
 
 </ideogram>
 ```
-`radius`で染色体の円の大きさ（ポジション）を指定している。  
+`radius`で染色体の円の大きさ（ポジション）を指定している。'r'は相対的な円の半径を意味している。  
 `thickness`で厚みを指定している。`p`はピクセル(pixel)を意味している。  
 `fill`をYesにすると、karyotypeで指定されている各染色体の色を使用する。  
 `stroke_color`は縁の色を指定する。
 `stroke_thickness`は縁の太さを指定する。  
 ![](https://github.com/AkimitsuLab/NGS-data-analysis-working-repo/blob/master/img/Circos%20Tutorials_%20Quick%20Start%20-%20Hello%20World%20__%20CIRCOS%20Circular%20GenomeingData%20Visualization%20-%20Google%20Chrome%202016-06-01%2020.39.50.png)
 [色の選択についての詳細](http://www.circos.ca/documentation/tutorials/configuration/configuration_files/)  
+
+### ラベル
+各染色体のエリアにラベル付けすることもできます。
+```
+# Minimum definition for ideogram labels.
+show_label       = yes
+
+# see etc/fonts.conf for list of font names
+label_font       = default 
+label_radius     = 1r + 75p
+label_size       = 30
+label_parallel   = yes
+```
+`show_label`をYesにすることで各染色体の名称を表示させることができます。
+`label_font`でフォントを指定する。defaultにすることで、デフォルトで指定されているフォントが自動的に割り当てられる。
+`label_radius`では、`r`で相対的な円の半径を指定するだけではなく、`p`を使った絶対値と組み合わせて指定することができる。
+`label_size`でラベルのサイズを指定する。
+`label_parallel`をYesにすることで、Ideogramに対して平行にラベルを表示させる。
