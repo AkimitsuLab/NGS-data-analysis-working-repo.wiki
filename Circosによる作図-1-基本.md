@@ -85,3 +85,31 @@ label_radius = dims(image,radius) - 50p
 label_radius = dims(ideogram,radius_outer) + 50p
 label_radius = dims(ideogram,radius_inner) - 50p
 ```
+
+### 補助目盛りとラベル
+各染色体に対して、補助目盛りとラベルを表示させることができます。
+`<ticks>`ブロック中に記載することもできますし、別ファイルとして用意してインポートすることもできます。
+```
+<ticks>
+
+<tick>
+</tick>
+
+<tick>
+</tick>
+...
+
+</ticks>
+```
+
+```
+<<include /path/to/ticks.conf>>
+```
+表示の方法は以下のとおり。
+```
+# Minimum definition for tick marks and labels.
+show_ticks          = yes
+show_tick_labels    = yes
+```
+`show_ticks`をYesにすることで、補助目盛りを表示させることができます。
+`show_tick_labels`をYesにすることで、補助目盛りのラベルを表示させることができます。
