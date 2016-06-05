@@ -41,6 +41,13 @@ chromosomes_reverse = /hs[234]/
 ### 色
 ```
 chromosomes_color   = hs1=red,hs2=orange,hs3=green,hs4=blue
+
+<colors>
+chr1* = red
+chr2* = orange
+chr3* = green
+chr4* = blue
+</colors>
 ```
 
 ### 位置
