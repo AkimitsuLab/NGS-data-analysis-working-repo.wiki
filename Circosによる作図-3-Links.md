@@ -60,3 +60,28 @@ show          = no
 ```
 `condition`に`var(intrachr)`が指定されており、linksの相手が同じ染色体同士であるかどうか判断している。異なる染色体同士であった場合、次のruleが適応される。  
 `show`がnoになっているので、上記の`condition`の条件を満たすペア(links)は表示しないという設定になっている。
+
+次の例を見てみる。
+```
+<rule>
+
+# This rule is applied to all remaining links, since its condition is always true.
+
+condition     = 1
+
+# The color of the link is set to the 2nd chromosome in the link
+# coordinate (link's end). Here eval() is required so that the
+# expression var(chr2) is evaluated (we want the result of var(chr2),
+# not the color named "var(chr2)"). Note that for conditions,
+# evaluation is automatic, but required for all other parameters.
+
+color         = eval(var(chr2))
+
+# After this rule is applied, the rule chain continues.
+
+flow          = continue
+</rule>
+```
+`condition`が`1`になっていることから、常に`condition`がTrue、つまりこのruleは常に適応されることを意味している。  
+`color`で`eval(var(chr2))`を指定することで、色を指定するのではなくchromosome2上のlinksに色をつける。  
+`flow = continue`とすることで、このruleが適応された後も、続く他のrules（rule chain）を評価する。
