@@ -9,8 +9,11 @@ chromosomes_display_default = no
 * 上記２つのミックス。
 * `-`を使うと、その染色体を除くことを意味する。
 ```
-chromosomes = hs1;hs2;hs3;h4
-chromosomes = /hs[1-4]$/
-chromosomes = /hs[1-4]$/;hs10;hs11
-chromosomes = /hs[1-4]$/;-hs3
+chromosomes = hs1;hs2;hs3;h4        => chr1,chr2,chr3,chr4
+# The $ anchor is necessary, otherwise chromosomes like hs10, hs11 and
+# hs20 are also matched.
+chromosomes = /hs[1-4]$/            => chr1,chr2,chr3,chr4
+chromosomes = /hs[1-4]$/;hs10;hs11  => chr1,chr2,chr3,chr4,chr10,chr11
+chromosomes = /hs[1-4]$/;-hs3       => chr1,chr2,chr4
 ```
+### スケール
