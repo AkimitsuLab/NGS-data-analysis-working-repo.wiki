@@ -38,6 +38,11 @@ chromosomes_scale   = /./=1rn
 chromosomes_reverse = /hs[234]/
 ```
 
+### 色
+```
+chromosomes_color   = hs1=red,hs2=orange,hs3=green,hs4=blue
+```
+
 ### 位置
 ```
 chromosomes_radius  = hs4:0.9r
