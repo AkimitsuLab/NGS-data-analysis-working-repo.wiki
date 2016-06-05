@@ -1,5 +1,18 @@
 ## Links
-染色体のある領域と別の領域を線で結ぶ。  
+染色体のある領域と別の領域を線で結ぶ。 
+linksで指定するファイルのフォーマットは以下のとおり。
+```
+hs1 465 30596 hs2 114046768 114076456
+hs1 486 76975 hs15 100263879 100338121
+hs1 486 30596 hs9 844 30515
+``` 
+1. chromsome number1  
+2. start site1  
+3. end site1  
+4. chromsome number2  
+5. start site2  
+6. end site2  
+
 `<links>`ブロック内に記述。
 ```
 <links>
