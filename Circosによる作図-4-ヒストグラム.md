@@ -41,3 +41,25 @@ type = histogram
 
 </plots>
 ```
+
+## ヒストグラム
+```
+<plot>
+type = histogram
+file = data/5/segdup.hs1234.stacked.txt
+r1   = 0.99r
+r0   = 0.92r
+</plot>
+```
+`type`でヒストグラムを指定。  
+`file`でファイルを指定。  
+`r0`で内郭、`r1`で外郭の円の半径を指定。  
+
+ビンの指定が染色体上で断続的に指定されているケース。
+```
+hs1 10 20 0.5
+hs1 30 40 0.25
+
+extend_bin = no | yes
+```
+ビンを連結させるかどうか。基本的にnoで構わない気がする。
