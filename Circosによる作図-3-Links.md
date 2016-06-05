@@ -85,3 +85,22 @@ flow          = continue
 `condition`が`1`になっていることから、常に`condition`がTrue、つまりこのruleは常に適応されることを意味している。  
 `color`で`eval(var(chr2))`を指定することで、色を指定するのではなくchromosome2上のlinksに色をつける。  
 `flow = continue`とすることで、このruleが適応された後も、続く他のrules（rule chain）を評価する。
+
+最後の例。
+```
+<rule>
+# If the link's start is on hs1...
+condition     = from(hs1)
+# ...set the radial position of the link's start to be close to the ideogram.
+radius1       = 0.99r
+</rule>
+
+<rule>
+# Same as the rule above, but applies to the end of the link.
+condition     = to(hs1)
+
+# 'radius2' (like chr2, start2, end2) refers to the variable 'radius' of the end of the link.
+radius2       = 0.99r
+</rule>
+```
+chromosome1からchromosome1まで、linksの`radius`に0.99rを適応させる。
