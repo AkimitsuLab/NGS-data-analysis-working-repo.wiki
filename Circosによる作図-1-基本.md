@@ -65,3 +65,23 @@ label_parallel   = yes
 `label_radius`では、`r`で相対的な円の半径を指定するだけではなく、`p`を使った絶対値と組み合わせて指定することができる。  
 `label_size`でラベルのサイズを指定する。  
 `label_parallel`をYesにすることで、Ideogramに対して平行にラベルを表示させる。  
+
+* `label_radius`のいろいろな指定の仕方
+```
+# relative to outer ideogram radius 
+label_radius = 1.1r
+label_radius = 0.8r
+
+# absolute position
+label_radius = 500p
+
+# relative position with absolute offset
+label_radius = 1r + 100p
+
+# using image dimensions
+label_radius = dims(image,radius) - 50p
+
+# using ideogram position
+label_radius = dims(ideogram,radius_outer) + 50p
+label_radius = dims(ideogram,radius_inner) - 50p
+```
