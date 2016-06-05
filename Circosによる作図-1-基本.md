@@ -60,8 +60,8 @@ label_radius     = 1r + 75p
 label_size       = 30
 label_parallel   = yes
 ```
-`show_label`をYesにすることで各染色体の名称を表示させることができます。
-`label_font`でフォントを指定する。defaultにすることで、デフォルトで指定されているフォントが自動的に割り当てられる。
-`label_radius`では、`r`で相対的な円の半径を指定するだけではなく、`p`を使った絶対値と組み合わせて指定することができる。
-`label_size`でラベルのサイズを指定する。
-`label_parallel`をYesにすることで、Ideogramに対して平行にラベルを表示させる。
+`show_label`をYesにすることで各染色体の名称を表示させることができます。  
+`label_font`でフォントを指定する。defaultにすることで、デフォルトで指定されているフォントが自動的に割り当てられる。  
+`label_radius`では、`r`で相対的な円の半径を指定するだけではなく、`p`を使った絶対値と組み合わせて指定することができる。  
+`label_size`でラベルのサイズを指定する。  
+`label_parallel`をYesにすることで、Ideogramに対して平行にラベルを表示させる。  
