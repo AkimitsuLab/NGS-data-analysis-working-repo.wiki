@@ -37,3 +37,26 @@ thickness     = 2
 
 </rules>
 ```
+rulesにはconditionsがあり、if文のようにまず１つ目のruleのconditionの条件を満たしているかどうか判断され、そのruleが適応される。conditionsを満たしていない場合、次のruleが適応される。
+
+```
+# The decision chain is composed of one or more <rule> blocks.
+
+<rule>
+# Each rule has a condition, formatting statements and an optional
+# 'flow' statement. If the condition is true, the rule is applied to
+# the data point and no further rules are checked (unless
+# flow=continue). If the condition is false, the next rule is checked.
+#
+# var(X) referrs to the value of variable X for the data point. Here 'intrachr' means intra-chromosomal.
+
+condition     = var(intrachr)
+
+# Any links that are intra-chromosomal will not be shown. Further rules are not tested.
+
+show          = no
+
+</rule>
+```
+`condition`に`var(intrachr)`が指定されており、linksの相手が同じ染色体同士であるかどうか判断している。異なる染色体同士であった場合、次のruleが適応される。  
+`show`がnoになっているので、上記の`condition`の条件を満たすペア(links)は表示しないという設定になっている。
