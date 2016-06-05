@@ -23,3 +23,5 @@ color = hs1_a5,hs1_a4,hs1_a3,hs1_a2,hs1_a1,hs1
 scale_log_base = 0.25
 </plot>
 ```
+LINEAR SCALINGとPOWER SCALINGがあり、Valueに応じて色分けすることができる。  
+`etc/colors.conf`にデフォルトの色のバリエーションが設定されており、各パラメータはあとから変更が可能。グラデーションをどうするか自身で指定することができる。
