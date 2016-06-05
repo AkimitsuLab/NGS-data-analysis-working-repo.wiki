@@ -113,3 +113,10 @@ show_tick_labels    = yes
 ```
 `show_ticks`をYesにすることで、補助目盛りを表示させることができます。
 `show_tick_labels`をYesにすることで、補助目盛りのラベルを表示させることができます。
+
+```
+radius           = 1r
+color            = black
+thickness        = 2p
+```
+いつもの設定方法を踏襲してる。
